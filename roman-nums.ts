@@ -28,13 +28,11 @@ export function parseRomanNumeral(rNumeral: string): number {
   numArray.slice(1).forEach((current) => {
     if (current === previous) {
       tally += current;
-    }
-    else if (current > previous) {
+    } else if (current > previous) {
       sum = sum + current - tally;
       tally = 0;
-    }
-    else {
-      tally = current
+    } else {
+      tally = current;
     }
   });
 
