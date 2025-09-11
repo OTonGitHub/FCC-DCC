@@ -30,10 +30,11 @@ export function parseRomanNumeral(rNumeral: string): number {
       tally += current;
     }
     else if (current > previous) {
-      sum = sum + current - tally
+      sum = sum + current - tally;
+      tally = 0;
     }
     else {
-      
+      tally = current
     }
   });
 
@@ -42,4 +43,4 @@ export function parseRomanNumeral(rNumeral: string): number {
   return 0;
 }
 
-parseRomanNumeral('IIX');
+console.log(parseRomanNumeral('IIX'));
