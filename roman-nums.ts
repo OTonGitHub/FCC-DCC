@@ -1,5 +1,6 @@
 // 3,999 → MMMCMXCIX
 // 7,888 → MMMMMMMDCCCLXXXVIII
+// 7,888 → MMMMMMMCCMLXXXVIII
 // 3,202 → MMMCCII
 // 5,404 → MMMMMCDIV
 
@@ -15,7 +16,7 @@ const RNUMAP = {
 
 type Roman = keyof typeof RNUMAP;
 
-export function parseRomanNumeral(rNumeral: string): number {
+export function parseRomanNumeralDumb(rNumeral: string): number {
   const numArray = Array.from(
     rNumeral.toUpperCase(),
     (rNum) => RNUMAP[rNum as Roman]
@@ -24,8 +25,6 @@ export function parseRomanNumeral(rNumeral: string): number {
   let previous = numArray[0],
     sum = numArray[0],
     tally = 0;
-
-  console.log(numArray, previous, sum, tally, numArray.slice(1));
 
   if (numArray.length === 1) return sum;
 
@@ -36,6 +35,7 @@ export function parseRomanNumeral(rNumeral: string): number {
       sum = sum + current - tally;
       tally = 0;
     } else {
+      sum += tally;
       tally = current;
     }
     previous = current;
@@ -45,4 +45,5 @@ export function parseRomanNumeral(rNumeral: string): number {
   return sum;
 }
 
-console.log(parseRomanNumeral('MMMCCII'));
+console.log(parseRomanNumeralDumb('MMMMMMMDCCCLXXXVIII'));
+console.log(parseRomanNumeralDumb('MMMMMMMCCMLXXXVIII'));
