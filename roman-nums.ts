@@ -23,8 +23,8 @@ export function parseRomanNumeralDumb(rNumeral: string): number {
   );
 
   let previous = numArray[0],
-    sum = numArray[0],
-    tally = 0;
+    tally = numArray[0],
+    sum = 0;
 
   if (numArray.length === 1) return sum;
 
@@ -45,5 +45,6 @@ export function parseRomanNumeralDumb(rNumeral: string): number {
   return sum;
 }
 
+console.log(parseRomanNumeralDumb('IV'));
 console.log(parseRomanNumeralDumb('MMMMMMMDCCCLXXXVIII'));
 console.log(parseRomanNumeralDumb('MMMMMMMCCMLXXXVIII'));
