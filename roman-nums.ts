@@ -44,7 +44,3 @@ export function parseRomanNumeralDumb(rNumeral: string): number {
   sum += tally;
   return sum;
 }
-
-console.log(parseRomanNumeralDumb('IV'));
-console.log(parseRomanNumeralDumb('MMMMMMMDCCCLXXXVIII'));
-console.log(parseRomanNumeralDumb('MMMMMMMCCMLXXXVIII'));
