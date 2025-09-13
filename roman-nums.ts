@@ -26,7 +26,7 @@ export function parseRomanNumeralDumb(rNumeral: string): number {
     tally = numArray[0],
     sum = 0;
 
-  if (numArray.length === 1) return sum;
+  if (numArray.length === 1) return tally;
 
   numArray.slice(1).forEach((current) => {
     if (current === previous) {
