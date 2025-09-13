@@ -1,3 +1,5 @@
+// 8 SEPTEMBER 2025
+
 const skipWords = ['A', 'FOR', 'AN', 'AND', 'BY', 'OF'];
 
 export default function buildAcronym(str: string): string {
